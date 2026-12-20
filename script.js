@@ -4,7 +4,7 @@ const services = [
   ['Birthday Celebrations','Memorable birthday parties for adults and children, styled with intention.','https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=900&q=82'],
   ['Anniversary Celebrations','Beautifully coordinated celebrations of the milestones that matter.','https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=82'],
   ['Baby Showers','Personalised baby shower celebrations with thoughtful decorations.','https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=82'],
-  ['Event Décor & Design','Creative event styling, decorations and venue transformations.','https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=82'],
+  ['Event Décor & Design','Creative event styling, decorations and venue transformations.','images/IMG_8110.jpg'],
   ['Catering Services','Catering arrangements for different occasions and event requirements.','https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=900&q=82'],
   ['Private & Religious Events','Personalised celebrations, religious gatherings and special occasions.','https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=82'],
   ['Team Building Events','Organised activities and corporate team-building experiences.','https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=82'],
@@ -19,7 +19,7 @@ const benefits = [
 const gallery = [
   ['Golden hour tablescape','Weddings','https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1200&q=85',true],
   ['An evening to remember','Celebrations','https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=85',false],
-  ['Details in bloom','Décor & Design','https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1200&q=85',false],
+  ['Details in bloom','Décor & Design','images/IMG_8110.jpg',false],
   ['Gathered beautifully','Private Events','https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1200&q=85',true],
   ['The finishing touch','Catering','https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1200&q=85',false],
   ['A room transformed','Corporate','https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=1200&q=85',false]
